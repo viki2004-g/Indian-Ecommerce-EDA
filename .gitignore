@@ -1,0 +1,20 @@
+# Large datasets
+*.csv
+*.zip
+
+# Python files
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+
+# Original working notebooks
+/data_cleaning.ipynb
+/capstone-eda.ipynb
+/Project_Finalization.ipynb
